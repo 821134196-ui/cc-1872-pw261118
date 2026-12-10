@@ -32,3 +32,10 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# RTL simulation / synthesis artefacts
+sim/*.vvp
+sim/*.vcd
+sim/stimulus.vh
+build/*.log
+build/*.v
